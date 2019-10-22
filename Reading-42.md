@@ -1,0 +1,4 @@
+I learned a new concept called Over-the-Air. This concept had no bearing on me, until I realized all react native applications needs updating to stay current.
+
+Over-the-Air (OTA)
+An OTA update does pretty much what it says. You send an update out, the user downloads it, and the app updates — much like the web. Typically this happens behind the scenes. OTA updates are a strong point of React Native (and other technologies like Cordova). Since we, the developers, usually write our logic in JavaScript (which doesn’t have to be compiled and installed) we can just send out a new JavaScript bundle, and once the user downloads it they have the updated logic! No waiting required.
